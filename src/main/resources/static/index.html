@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RushSeat · Reservation lab</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="/styles.css"><script defer src="/app.js"></script>
+</head><body>
+<header><div class="logo"><i></i>RushSeat</div><span class="tag">RESERVATION LAB</span>
+<button id="fresh">New show <span aria-hidden="true">+</span></button></header>
+<main>
+<p class="kicker">01 &nbsp;/&nbsp; CONCURRENCY TEST</p>
+<h1>One seat. <span id="buyersLabel">50</span> buyers.</h1>
+<p class="intro">Pick a seat and send simultaneous requests. Only one buyer should get the hold.</p>
+<div class="layout">
+<section class="map">
+<div class="line"><h2>Seat map</h2><span id="available">Loading…</span></div>
+<div class="stage">STAGE</div>
+<div id="seats" aria-label="Choose a seat"></div>
+<div class="legend"><span>Available</span><span>Selected</span><span>Held</span><span>Booked</span></div>
+</section>
+<section class="panel">
+<div class="line"><h2>Race controls</h2><strong id="chosen">C4</strong></div>
+<label for="buyers">Simultaneous buyers <output id="count" for="buyers">50</output></label>
+<input type="range" min="2" max="100" id="buyers" value="50">
+<div class="line limits"><span>2</span><span>100</span></div>
+<button class="primary" id="race" disabled>Run race <span>→</span></button>
+<div class="line caption"><h3>Last race</h3><button id="export" hidden>Export CSV ↓</button></div>
+<div class="metrics"><span>Holds<b id="wins">–</b></span><span>Conflicts<b id="losses">–</b></span><span>p95 (ms)<b id="p95">–</b></span></div>
+<div id="bars" role="img" aria-label="No measurements yet"></div>
+<div class="line limits"><span>Fastest</span><span>Slowest</span></div>
+</section>
+</div>
+<div class="status"><div><div id="result" aria-live="polite">Connecting to the reservation service…</div><div id="details"></div></div>
+<button id="confirm" hidden>Confirm booking</button></div>
+<footer><span id="audit"></span><span>Java 21 &nbsp; / &nbsp; Spring Boot &nbsp; / &nbsp; SQL</span></footer>
+</main></body></html>

@@ -1,0 +1,28 @@
+*{box-sizing:border-box}body{margin:0;background:#f4f4ef;color:#192a2c;font:16px Arial,Helvetica,sans-serif}
+header,main{max-width:1130px;padding:0 35px;margin:auto}header,.line,.logo,.status,footer,.legend{display:flex;align-items:center;justify-content:space-between}
+header{height:86px;border-bottom:1px solid #cdd4cd;gap:20px}.logo{font-weight:850;font-size:24px;letter-spacing:-1px;gap:10px}
+i{display:inline-block;width:28px;height:23px;transform:skew(-17deg);background:repeating-linear-gradient(to right,#e2512b 0 7px,transparent 7px 10px)}
+.tag,.kicker,.stage,.caption h3,footer,#available,#chosen,.limits{font:600 11px 'Courier New',monospace;letter-spacing:1.2px}
+.tag{margin-right:auto;border-left:1px solid #bdc9bd;padding:4px 19px;color:#5e6c68}
+button{border:0;cursor:pointer;background:none;color:inherit;font:600 14px Arial}button:focus-visible{outline:3px solid #de7c15;outline-offset:3px}
+button:disabled{cursor:auto;opacity:.6}#fresh,#confirm{border-radius:8px;padding:12px 18px;border:1px solid #b3bfb8}#fresh span{margin-left:8px}
+.kicker{margin:36px 0 11px;color:#af3e1a}h1{font-size:clamp(38px,5vw,64px);letter-spacing:-.058em;margin:0;line-height:1.05}
+.intro{color:#536463;line-height:1.5;margin:12px 0 27px}.layout{display:grid;grid-template-columns:1.33fr 1fr;gap:18px}
+section,.status{border-radius:18px;padding:26px 29px}.map,.status{background:white;border:1px solid #dce2dc}h2{font-size:21px;letter-spacing:-.7px;margin:0}#available{color:#526a63}
+.stage{width:81%;height:36px;text-align:center;border-top:3px solid #6d8382;border-radius:50% 50% 0 0/12px 12px 0 0;background:linear-gradient(#e5ece9,white);padding-top:10px;margin:23px auto 13px;color:#566966;letter-spacing:4px}
+#seats{display:grid;grid-template-columns:repeat(4,1fr) .55fr repeat(4,1fr);gap:9px 7px;max-width:454px;margin:auto}
+.seat{background:#e6ebe7;color:#394b4c;border-radius:8px 8px 5px 5px;height:35px;font:600 12px monospace;border-bottom:4px solid #c6d3ce}
+.seat:nth-child(8n+5){grid-column:6}.seat:hover:not(:disabled){outline:2px solid #607b72}
+.legend{margin:24px auto 0;max-width:390px;color:#526460;font-size:12px;flex-wrap:wrap;gap:10px}.legend span:before{content:"";display:inline-block;width:10px;height:10px;background:#dbe3df;border-radius:3px;margin-right:6px}
+.selected,.legend span:nth-child(2):before{background:#ee5930;color:white;border-color:#be3a19}
+.held,.legend span:nth-child(3):before{background:#ffcc72;border-color:#eaa337;color:#493611}
+.booked,.legend span:nth-child(4):before{background:#244747;color:white;border-color:#112a2c}
+.seat:disabled{opacity:1}.panel{background:#102f32;color:white}#chosen{padding:6px 10px;border:1px solid #547375;color:#c5e7db;border-radius:6px;font-size:15px}
+label{display:block;margin:28px 0 11px;color:#d0e4e0;font-size:14px}output{float:right;color:#fff;font-weight:bold}input{width:100%;accent-color:#f77446;margin:0}.limits{color:#a5c0bb;letter-spacing:.2px;margin-top:4px}
+.primary{margin:19px 0 21px;width:100%;border-radius:9px;color:#251c17;background:#ff835b;padding:15px 18px;text-align:left;font-size:16px}
+.primary span{float:right}.primary:hover:not(:disabled){background:#ff9b77}.caption{border-top:1px solid #355356;padding:18px 0 14px}.caption h3{margin:0;color:#abc4c1;text-transform:uppercase}
+#export{color:#b7e4d6;font-size:12px;padding:0}.metrics{display:grid;grid-template-columns:repeat(3,1fr);color:#bad2ce;font-size:13px}.metrics b{display:block;margin-top:4px;font-size:28px;color:white;letter-spacing:-1px}
+#wins{color:#96e5bc}#bars{display:flex;gap:2px;height:55px;align-items:flex-end;margin:15px 0 7px;border-bottom:1px solid #55726e}#bars div{background:#8bbab5;flex:1;border-radius:2px 2px 0 0}
+.status{margin:18px 0;padding:17px 24px;font-weight:600;gap:20px}#details{font-size:14px;font-weight:400;color:#526461;margin-top:5px}
+#confirm{background:#143a39;color:white;flex-shrink:0}footer{color:#566866;font-size:11px;letter-spacing:.1px;margin:20px 0 35px;gap:15px;flex-wrap:wrap}
+@media(max-width:820px){.layout{grid-template-columns:1fr}.tag{display:none}main,header{padding:0 17px}section,.status{padding:20px 16px}#seats{gap:7px 4px}.seat{font-size:10px;padding:0;height:32px}.status{flex-wrap:wrap}h1{font-size:clamp(31px,8vw,52px)}.kicker{margin-top:23px}.legend{font-size:11px}#fresh{padding:9px 12px}.stage{margin-top:23px}header{height:69px}}
